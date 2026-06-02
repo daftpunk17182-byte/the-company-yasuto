@@ -5,6 +5,7 @@ require_once 'Database.php';
 class User extends Database{
     public function store($request)
     {
+        # store () used insert recoads to users table.
         $first_name = $request['first_name'];
         $last_name = $request['last_name'];
         $username = $request['username'];
@@ -62,6 +63,7 @@ class User extends Database{
     }
 
     public function getAllUsers() {
+        #getAllUsers to select all the users in the users table. 
         $sql = "SELECT * FROM users";
 
         if ($result = $this->conn->query($sql)) {
